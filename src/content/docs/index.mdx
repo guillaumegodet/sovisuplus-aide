@@ -9,55 +9,41 @@ hero:
       link: /demarrer/sovisuplus-en-5-minutes/
       icon: right-arrow
     - text: Glossaire
-      link: /demarrer/glossaire/
+      link: /pour-aller-plus-loin/glossaire/
       variant: minimal
 ---
 
 import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
 import { SOVISUPLUS_VERSION } from '../../lib/version';
 
-## Nouveautés de SoVisu+ {SOVISUPLUS_VERSION}
-
-Cette aide décrit SoVisu+ {SOVISUPLUS_VERSION}, version indiquée en haut de chaque page. Chaque établissement met à jour
-SoVisu+ à son rythme : votre instance peut ne pas être encore dans cette version.
-
-Par rapport à la version 1.3, la série 1.6 (versions 1.6.0 à 1.6.4, septembre et octobre 2026) apporte :
-
-- **Une recherche plus tolérante** aux fautes et aux variantes d'écriture.
-- **Le téléchargement du graphique** Mots-clés et collaborations : voir [Exporter un graphique](/guides/visualiser/exporter-un-graphique/).
-- **Modifier le compte**, accessible depuis le tableau de bord et la page Structures, pour les personnes autorisées.
-- **Le dépôt dans HAL** depuis la fiche d'une publication, si votre établissement l'a configuré : voir
-  [Déposer dans HAL](/guides/hal/deposer-dans-hal/).
-- **Un IdRef ne peut plus être supprimé** par son titulaire : voir [Identifiants](/donnees/identifiants/).
-
-Les fonctions annoncées mais pas encore disponibles sont dans [Fonctions à venir](/donnees/fonctions-a-venir/). Cette aide
-est en ligne depuis novembre 2026.
+Cette aide décrit SoVisu+ {SOVISUPLUS_VERSION}. Chaque établissement met à jour SoVisu+ à son rythme : votre instance peut
+ne pas être encore dans cette version. Voir les [Nouveautés](/pour-aller-plus-loin/nouveautes/).
 
 ## Parcourir l'aide
 
 <CardGrid>
 	<Card title="Démarrer" icon="rocket">
-		Une visite de SoVisu+, puis ce que vous pouvez faire selon votre profil.
-		[Premiers pas](/demarrer/premiers-pas/)
+		Une visite de SoVisu+ et ce que vous pouvez faire selon votre profil.
+		[SoVisu+ en 5 minutes](/demarrer/sovisuplus-en-5-minutes/)
 	</Card>
-	<Card title="Comprendre les données" icon="magnifier">
+	<Card title="Rubriques de l'application" icon="document">
+		Une rubrique de SoVisu+, une série de pages : mon profil, publications, tableau de bord, structures.
+		[Commencer par mon profil](/rubriques/mon-profil/lire-mon-profil/)
+	</Card>
+	<Card title="Tutoriels" icon="open-book">
+		Corriger une donnée, ou mener une démarche complète qui enchaîne plusieurs rubriques : pour un chercheur ou un
+		référent de laboratoire.
+		[Fiabiliser mes publications](/tutoriels/fiabiliser-mes-publications/)
+	</Card>
+	<Card title="Pour aller plus loin" icon="magnifier">
 		D'où viennent les informations, comment elles sont construites et ce qu’il faut savoir pour les interpréter.
-		[Sources et moissonnage](/donnees/sources-et-moissonnage/)
-	</Card>
-	<Card title="Guides pratiques" icon="document">
-		Une tâche, une page : vérifier ses identifiants, mettre à jour ses publications, fusionner des doublons.
-		[Commencer par mon profil](/guides/mon-profil/lire-mon-profil/)
-	</Card>
-	<Card title="Cas d’usage" icon="open-book">
-		Une démarche complète, du début à la fin, qui enchaîne plusieurs guides : pour un chercheur ou un référent de
-		laboratoire.
-		[Fiabiliser mes publications](/cas-d-usage/fiabiliser-mes-publications/)
+		[Sources et moissonnage](/pour-aller-plus-loin/sources-et-moissonnage/)
 	</Card>
 </CardGrid>
 
 ## Une donnée vous semble fausse ?
 
 <CardGrid>
-	<LinkCard title="Où corriger quoi" description="SoVisu+, annuaire, HAL ou source d'origine : où faire la correction et qui prévenir." href="/guides/corriger/ou-corriger-quoi/" />
-	<LinkCard title="Support" description="Poser une question ou signaler un problème." href="/guides/support/" />
+	<LinkCard title="Où corriger quoi" description="SoVisu+, annuaire, HAL ou source d'origine : où faire la correction et qui prévenir." href="/tutoriels/corriger/ou-corriger-quoi/" />
+	<LinkCard title="Support" description="Poser une question ou signaler un problème." href="/support/" />
 </CardGrid>

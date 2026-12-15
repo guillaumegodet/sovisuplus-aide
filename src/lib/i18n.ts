@@ -23,11 +23,12 @@ export const STRINGS = {
 		llmsSummary:
 			"SoVisu+ est une application au service des chercheurs et des structures de recherche : visualiser et qualifier les publications, les identifiants et les collaborations. Chaque page existe en Markdown (lien ci-dessous) ; /llms-full.txt contient toute l'aide en un seul fichier.",
 		sections: {
-			accueil: 'Accueil et nouveautés',
+			accueil: 'Accueil',
 			demarrer: 'Démarrer',
-			donnees: 'Comprendre les données',
-			guides: 'Guides pratiques',
-			casUsage: 'Cas d’usage',
+			rubriques: 'Rubriques de l’application',
+			tutoriels: 'Tutoriels',
+			plusLoin: 'Pour aller plus loin',
+			support: 'Support',
 		},
 	},
 	en: {
@@ -41,11 +42,12 @@ export const STRINGS = {
 		llmsSummary:
 			'SoVisu+ is an application for researchers and research structures: view and curate publications, identifiers and collaborations. Every page is also available in Markdown (links below); /en/llms-full.txt contains the whole help in a single file.',
 		sections: {
-			accueil: "Home and what's new",
+			accueil: 'Home',
 			demarrer: 'Get started',
-			donnees: 'Understanding the data',
-			guides: 'How-to guides',
-			casUsage: 'Use cases',
+			rubriques: 'Application sections',
+			tutoriels: 'Tutorials',
+			plusLoin: 'Going further',
+			support: 'Support',
 		},
 	},
 } as const;
