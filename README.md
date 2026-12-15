@@ -12,11 +12,12 @@ l'exploitation restent documentées dans le dépôt de SoVisu+. Licence : CeCILL
 
 ```
 src/content/docs/
-  index.mdx               accueil et nouveautés de la version décrite
-  demarrer/               SoVisu+ en 5 minutes, premiers pas, glossaire
-  guides/<rubrique>/      une tâche = une page
-  cas-d-usage/            parcours complets (« Cas d’usage »)
-  donnees/                « Comprendre les données » (référence)
+  index.mdx               accueil
+  demarrer/               « SoVisu+ en 5 minutes » (une seule page)
+  rubriques/<onglet>/     une rubrique de l'application, une tâche = une page
+  tutoriels/              corriger une donnée, parcours complets
+  pour-aller-plus-loin/   référence : sources, identifiants, droits, nouveautés, glossaire
+  support.mdx             contacter l'équipe de son établissement
   en/                     version anglaise, mêmes chemins de fichiers
 src/components/QuiOu.astro      encadré « Qui peut le faire, et où » des guides
 src/components/PageTitle.astro  surcharge Starlight : lien « Voir en Markdown »
@@ -36,7 +37,7 @@ scripts/check-public.mjs        garde-fou contre les données personnelles ou in
    `example.org`, aucun nom d'hôte interne. Seules exceptions : les contacts publics listés dans `scripts/check-public.mjs`.
 4. Ne pas présenter la configuration d'un établissement comme le fonctionnement général : utiliser la mention
    « Disponibilité » (`disponibilite` de `<QuiOu>`).
-5. Une fonction inachevée va dans `donnees/fonctions-a-venir`, pas dans un guide.
+5. Une fonction inachevée va dans `pour-aller-plus-loin/fonctions-a-venir`, pas dans un guide.
 6. **Toute page s'écrit dans les deux langues :** `src/content/docs/en/` reprend les **mêmes chemins de fichiers** (slugs
    français, requis par le sélecteur de langue), avec des liens internes en `/en/…`. Les libellés de l'interface viennent de
    `src/locales/en/messages.po` de SoVisu+, tels quels, même maladroits : c'est ce que l'utilisateur voit à l'écran.
@@ -75,6 +76,6 @@ recréer le conteneur. Le bouton « Assistance » apparaît dans la barre latér
 ## À chaque nouvelle version de SoVisu+
 
 1. `git diff <ancienne>..<nouvelle> -- src/locales/fr/messages.po` dans le dépôt SoVisu+, plus les notes de version.
-2. Revoir les pages touchées et `donnees/fonctions-a-venir`.
-3. Relever la version dans `src/lib/version.ts` (bandeau d'en-tête et accueil) et dans ce README, puis remplacer le
-   bloc « Nouveautés » des deux pages d'accueil. Les pages ne citent pas la version : elle n'est écrite qu'une fois.
+2. Revoir les pages touchées et `pour-aller-plus-loin/fonctions-a-venir`.
+3. Relever la version dans `src/lib/version.ts` (bandeau d'en-tête, accueil et Nouveautés) et dans ce README, puis
+   réécrire `pour-aller-plus-loin/nouveautes.mdx` dans les deux langues. Les pages ne citent pas la version : elle n'est écrite qu'une fois.

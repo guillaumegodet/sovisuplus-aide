@@ -35,30 +35,31 @@ export const toMarkdown = (entry: CollectionEntry<'docs'>): string => {
 	return `# ${entry.data.title}${summary}\n\n${body}\n`;
 };
 
-/** Help sections in reading order (same order as the sidebar in astro.config.mjs). The home page (id 'index', or 'en') holds
- * the « Nouveautés » of the documented version. */
+/** Help sections in reading order (same order as the sidebar in astro.config.mjs). */
 export const SECTIONS = [
 	{ prefix: '', key: 'accueil' },
 	{ prefix: 'demarrer/', key: 'demarrer' },
-	{ prefix: 'donnees/', key: 'donnees' },
-	{ prefix: 'guides/', key: 'guides' },
-	{ prefix: 'cas-d-usage/', key: 'casUsage' },
+	{ prefix: 'rubriques/', key: 'rubriques' },
+	{ prefix: 'tutoriels/', key: 'tutoriels' },
+	{ prefix: 'pour-aller-plus-loin/', key: 'plusLoin' },
+	{ prefix: 'support', key: 'support' },
 ] as const;
 
 /** Page prefixes in sidebar order — keep in sync with `sidebar` in astro.config.mjs. */
 const SIDEBAR_ORDER = [
 	'demarrer/',
-	'donnees/',
-	'guides/mon-profil/',
-	'guides/publications/',
-	'guides/fiche-publication/',
-	'guides/hal/',
-	'guides/visualiser/',
-	'guides/structures/',
-	'guides/corriger/',
-	'guides/assistant',
-	'guides/support',
-	'cas-d-usage/',
+	'rubriques/mon-profil/',
+	'rubriques/publications/tableau/',
+	'rubriques/publications/fiche/',
+	'rubriques/tableau-de-bord/',
+	'rubriques/structures/',
+	'rubriques/navigation/',
+	'rubriques/assistant',
+	'tutoriels/corriger/',
+	'tutoriels/fiabiliser-mes-publications',
+	'tutoriels/referent-labo-nettoyer-le-corpus',
+	'pour-aller-plus-loin/',
+	'support',
 ];
 const rank = (id: string): number => {
 	const i = SIDEBAR_ORDER.findIndex((prefix) => id.startsWith(prefix));
